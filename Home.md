@@ -1,1 +1,8 @@
-Welcome to the LibreELEC.tv wiki!
+# Thoradia Add-ons
+## Summary
+| Add-on | Web User Interface | Updates  | Auto-update |
+| ------ | ------------------ | -------- | ----------- |
+| CouchPotato | [http://libreelec.local:5050](http://libreelec.local:5050) | [commits](https://github.com/CouchPotato/CouchPotatoServer/commits/master) | yes |
+| Deluge | [http://libreelec.local:8112](http://libreelec.local:8112) | [releases](https://github.com/deluge-torrent/deluge/releases) | no |
+| Headphones | [http://libreelec.local:8181](http://libreelec.local:8181) | [commits](https://github.com/rembo10/headphones/commits/master) | yes |
+| Jackett | [http://libreelec.local:9117](http://libreelec.local:9117) | [releases](https://github.com/Jackett/Jackett/releases) | no |
