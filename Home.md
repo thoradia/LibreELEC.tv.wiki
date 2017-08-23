@@ -11,3 +11,6 @@
 | Radarr | [http://libreelec.local:7878](http://libreelec.local:7878) | [releases](https://github.com/Radarr/Radarr/releases) | yes |
 | ruTorrent | [http://libreelec.local:6880](http://libreelec.local:6880) | [releases](https://github.com/Novik/ruTorrent/releases) | no |
 | SABnzbd | [http://libreelec.local:8085](http://libreelec.local:8085) | [releases](https://github.com/sabnzbd/sabnzbd/releases) | no |
+| SickRage | [http://libreelec.local:8081](http://libreelec.local:8081) | [releases](https://github.com/SickRage/SickRage/releases) | yes |
+| Sonarr | [http://libreelec.local:8989](http://libreelec.local:8989) | [releases](https://github.com/Sonarr/Sonarr/releases) | yes |
+| Transmission | [http://libreelec.local:9091](http://libreelec.local:9091) | [releases](https://github.com/transmission/transmission/releases) | no |
