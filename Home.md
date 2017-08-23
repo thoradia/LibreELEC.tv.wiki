@@ -8,3 +8,5 @@
 | Jackett | [http://libreelec.local:9117](http://libreelec.local:9117) | [releases](https://github.com/Jackett/Jackett/releases) | yes |
 | NZBGet | [http://libreelec.local:6789](http://libreelec.local:6789) | [releases](https://github.com/nzbget/nzbget/releases) | no |
 | qBittorrent | [http://libreelec.local:8880](http://libreelec.local:8880) | [releases](https://github.com/qbittorrent/qBittorrent/releases) | no |
+| Radarr | [http://libreelec.local:7878](http://libreelec.local:7878) | [releases](https://github.com/Radarr/Radarr/releases) | yes |
+| ruTorrent | [http://libreelec.local:6880](http://libreelec.local:6880) | [releases](https://github.com/Novik/ruTorrent/releases) | yes |
