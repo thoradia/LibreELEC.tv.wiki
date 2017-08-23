@@ -7,3 +7,4 @@
 | Headphones | [http://libreelec.local:8181](http://libreelec.local:8181) | [commits](https://github.com/rembo10/headphones/commits/master) | yes |
 | Jackett | [http://libreelec.local:9117](http://libreelec.local:9117) | [releases](https://github.com/Jackett/Jackett/releases) | yes |
 | NZBGet | [http://libreelec.local:6789](http://libreelec.local:6789) | [releases](https://github.com/nzbget/nzbget/releases) | no |
+| qBittorrent | [http://libreelec.local:8880](http://libreelec.local:8880) | [releases](https://github.com/qbittorrent/qBittorrent/releases) | no |
